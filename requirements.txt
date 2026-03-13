@@ -1,0 +1,19 @@
+# pet-agent-file 依赖
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+celery[redis]>=5.3.0
+flower>=2.0.0
+langchain>=0.1.0
+langchain-community>=0.0.20
+llama-index>=0.10.0
+python-docx>=1.1.0
+openpyxl>=3.1.0
+mistune>=3.0.0
+sqlalchemy>=2.0.0
+pymysql>=1.1.0
+redis>=5.0.0
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+
+# 向量数据库（Milvus 云）
+pymilvus>=2.4.0
