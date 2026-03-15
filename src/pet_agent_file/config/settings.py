@@ -27,11 +27,12 @@ class Settings(BaseSettings):
     CELERY_RESULT_BACKEND: str = "redis://localhost:6379/1"
 
     # Milvus 云（向量数据库）
+    # 真实连接信息通过环境变量或 .env 配置，避免在代码中重复维护或泄露
     MILVUS_URI: str = ""  # 集群端点，如 https://xxx.zillizcloud.com:19540
     MILVUS_TOKEN: str = ""  # API Key 或 username:password
     MILVUS_DB_NAME: str = "default"
 
-    # MySQL
+    # MySQL（默认开发配置，真实环境建议通过环境变量覆盖）
     MYSQL_HOST: str = "localhost"
     MYSQL_PORT: int = 3306
     MYSQL_USER: str = "pet_agent"

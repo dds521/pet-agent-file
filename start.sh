@@ -20,7 +20,7 @@ fi
 # 应用入口与端口（可通过环境变量覆盖）
 export PYTHONPATH="${PYTHONPATH:-$ROOT_DIR/src}:$ROOT_DIR/src"
 HOST="${HOST:-0.0.0.0}"
-PORT="${PORT:-8000}"
+PORT="${PORT:-8005}"
 APP="${APP:-pet_agent_file.main:app}"
 
 MODE="${1:-dev}"
